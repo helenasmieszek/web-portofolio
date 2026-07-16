@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Helena Smieszek | Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400..800&amp;family=Inter:wght@300..700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-container": "#fd933d",
+                        "surface": "#faf9f6",
+                        "surface-container": "#efeeeb",
+                        "outline": "#737973",
+                        "background": "#faf9f6",
+                        "surface-container-high": "#e9e8e5",
+                        "surface-container-highest": "#e3e2e0",
+                        "on-primary-fixed": "#0b2013",
+                        "surface-bright": "#faf9f6",
+                        "on-primary-container": "#819986",
+                        "on-surface": "#1a1c1a",
+                        "primary-fixed-dim": "#b4cdb8",
+                        "surface-container-low": "#f4f3f1",
+                        "error": "#ba1a1a",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-variant": "#e3e2e0",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#6f3800",
+                        "on-secondary-fixed-variant": "#713700",
+                        "on-tertiary": "#ffffff",
+                        "primary-fixed": "#d0e9d4",
+                        "on-error": "#ffffff",
+                        "surface-tint": "#4d6453",
+                        "on-secondary-container": "#693300",
+                        "on-secondary-fixed": "#301400",
+                        "tertiary-fixed-dim": "#ffb780",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-container": "#cd8143",
+                        "surface-dim": "#dbdad7",
+                        "secondary-fixed-dim": "#ffb783",
+                        "inverse-primary": "#b4cdb8",
+                        "secondary-fixed": "#ffdcc5",
+                        "inverse-surface": "#2f312f",
+                        "primary-container": "#1b3022",
+                        "error-container": "#ffdad6",
+                        "secondary": "#944a00",
+                        "tertiary-container": "#472200",
+                        "on-background": "#1a1c1a",
+                        "on-primary-fixed-variant": "#364c3c",
+                        "primary": "#061b0e",
+                        "outline-variant": "#c3c8c1",
+                        "on-surface-variant": "#434843",
+                        "tertiary-fixed": "#ffdcc4",
+                        "on-tertiary-fixed": "#2f1400",
+                        "on-error-container": "#93000a",
+                        "inverse-on-surface": "#f2f1ee",
+                        "tertiary": "#291100"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "20px",
+                        "section-gap": "120px",
+                        "margin-desktop": "64px",
+                        "container-max": "1280px",
+                        "gutter": "24px",
+                        "unit": "8px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Syne", "sans-serif"],
+                        "label-lg": ["Inter", "sans-serif"],
+                        "display-xl": ["Syne", "sans-serif"],
+                        "display-lg": ["Syne", "sans-serif"],
+                        "label-sm": ["Inter", "sans-serif"],
+                        "headline-xl": ["Syne", "sans-serif"],
+                        "body-lg": ["Inter", "sans-serif"],
+                        "body-md": ["Inter", "sans-serif"]
+                    },
+                    "fontSize": {
+                        "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "display-xl": ["84px", {"lineHeight": "90px", "letterSpacing": "-0.03em", "fontWeight": "800"}],
+                        "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                        "headline-xl": ["48px", {"lineHeight": "56px", "fontWeight": "700"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 48; }
+        .text-outline-layered { -webkit-text-stroke: 1px currentColor; color: transparent; }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-secondary-container selection:text-primary">
+<!-- Top Navigation -->
+<nav class="fixed top-0 left-0 w-full z-50 bg-background/90 backdrop-blur-md">
+<div class="flex justify-between items-center w-full px-margin-desktop py-6 max-w-container-max mx-auto">
+<a class="font-headline-lg text-headline-lg font-bold text-primary" href="#">Helena Smieszek</a>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant font-body-md hover:text-secondary transition-colors duration-300" href="#about">About</a>
+<a class="text-on-surface-variant font-body-md hover:text-secondary transition-colors duration-300" href="#gallery">Gallery</a>
+<a class="text-on-surface-variant font-body-md hover:text-secondary transition-colors duration-300" href="#coding">Coding</a>
+<a class="px-6 py-2 bg-secondary-container text-primary font-bold rounded-full hover:scale-95 transition-all" href="#contact">Get in touch</a>
+</div>
+</div>
+</nav>
+<main class="pt-24 overflow-x-hidden">
+<!-- Hero Section -->
+<section class="relative min-h-[921px] flex flex-col justify-center px-margin-desktop max-w-container-max mx-auto mb-section-gap" id="hero">
+<div class="grid grid-cols-12 gap-gutter relative items-end">
+<!-- Decorative Layering -->
+<div class="absolute -top-10 left-0 w-full h-full pointer-events-none opacity-20">
+<span class="text-[180px] font-black uppercase text-outline-layered absolute top-0 left-0 leading-none">Creative</span>
+<span class="text-[180px] font-black uppercase text-outline-layered absolute top-40 right-0 leading-none">Curator</span>
+</div>
+<div class="col-span-12 lg:col-span-7 z-10">
+<h1 class="font-display-xl text-display-xl text-primary mb-8 max-w-2xl">
+                        Aspiring Artist weaving <span class="text-secondary">imagination</span> into visuals and code.
+                    </h1>
+<div class="flex items-center gap-6">
+<a class="bg-secondary-container text-primary font-bold px-8 py-4 rounded-full text-lg hover:bg-secondary hover:text-white transition-all flex items-center gap-2" href="#gallery">
+                            Lihat Karya Saya
+                            <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+<div class="flex flex-col">
+<span class="font-label-sm text-outline uppercase tracking-widest">Based in</span>
+<span class="font-bold">Somewhere Creative</span>
+</div>
+</div>
+</div>
+<div class="col-span-12 lg:col-span-5 relative mt-16 lg:mt-0">
+<div class="aspect-[3/4] bg-primary-container rounded-lg relative overflow-hidden group">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 scale-105 group-hover:scale-100" data-alt="A stylized, artistic portrait of a young female creative with a thoughtful expression. She is framed against a vibrant earthy orange background with forest green geometric overlays. The lighting is dramatic and moody, reflecting a high-end editorial photography style that blends traditional painting textures with sharp digital minimalism. She wears modern, simple black attire." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2KMIuedXR3XNb4fJFXKzM_Sxqh81M17sg-FufbTfmcCPs0k5bGLsDtKo8d2G4pTdsh5u_QFkPa89aLyLBTKqP9VPHuAJJyFQHKq7Sszi8QQXNYbCAWg72fsjCKWgw2Jf2-voPTzm6oZZZDVZ7CPhYMiht-oYXlbSp98QVEtdH0mhlPYwGhvvcXB1wn-r6G8_nDDM0qsx_HVpSxsIs-zxImkKfzJpmoz5wiRF-4XeuVQ873DizT0OQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent"></div>
+<div class="absolute bottom-8 left-8 text-white">
+<span class="font-label-lg uppercase block mb-2 opacity-70">The Artist</span>
+<span class="font-headline-lg">H. Smieszek</span>
+</div>
+</div>
+<!-- Absolute Floatings -->
+<div class="absolute -bottom-8 -left-8 p-6 bg-secondary-container rounded-lg hidden md:block">
+<span class="material-symbols-outlined text-white text-4xl mb-4" style="font-variation-settings: 'FILL' 1;">palette</span>
+<p class="font-label-lg leading-tight">100+ Digital<br/>Canvases</p>
+</div>
+</div>
+</div>
+<div class="mt-20 flex justify-center">
+<div class="flex flex-col items-center animate-bounce">
+<span class="font-label-sm uppercase tracking-[0.2em] mb-4">Scroll down</span>
+<div class="w-1 h-12 bg-secondary"></div>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="bg-primary text-surface py-24 px-margin-desktop" id="about">
+<div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
+<div class="order-2 md:order-1">
+<div class="inline-block px-4 py-1 border border-secondary text-secondary rounded-full font-label-sm uppercase tracking-widest mb-6">Introduction</div>
+<h2 class="font-headline-xl text-headline-xl mb-8">Bridging the gap between a high school desk and the digital canvas.</h2>
+<p class="font-body-lg text-body-lg text-surface-variant mb-6 leading-relaxed">
+                        I am Helena—a high school student by day, and an explorer of visual narratives by night. My journey started with a pencil and a notebook, but it quickly evolved into a passion for digital art and front-end engineering. 
+                    </p>
+<p class="font-body-lg text-body-lg text-surface-variant mb-10 leading-relaxed">
+                        I don't just "make things look pretty." I weave together the logic of code with the fluidity of imagination to create experiences that feel intentional. Currently mastering the dance between HTML, CSS, and the infinite possibilities of a blank canvas.
+                    </p>
+<div class="flex gap-12">
+<div>
+<span class="block font-headline-lg text-secondary">03</span>
+<span class="font-label-sm uppercase opacity-60">Years Coding</span>
+</div>
+<div>
+<span class="block font-headline-lg text-secondary">50+</span>
+<span class="font-label-sm uppercase opacity-60">Art Pieces</span>
+</div>
+<div>
+<span class="block font-headline-lg text-secondary">01</span>
+<span class="font-label-sm uppercase opacity-60">Vision</span>
+</div>
+</div>
+</div>
+<div class="order-1 md:order-2 grid grid-cols-2 gap-4">
+<div class="aspect-square bg-surface-container rounded-lg overflow-hidden translate-y-12">
+<img class="w-full h-full object-cover" data-alt="A close-up artistic shot of art supplies—colored pencils, charcoal, and brushes—arranged neatly on an off-white textured paper. The lighting is soft morning sunlight, casting gentle shadows. The color palette is earth-toned, with forest green and ochre accents from the wood of the pencils." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA56wO0F1p2c0d38eAWPHd1hm1k5g_B3C3WseBGTbYlhOjzG14UgDithiHccifb_RbZW0P6BfIzXKqP1rEPdCpMXmzmErPVlehMRESyt3Hw8OM3T63JySG36FoAHbJyRBgxjElLSv9-XzR9tjpdwomBo9iNRVVzmJhFB51EskQRg-PGFoxqDJh7RogPesHN_e77vFRGe1tMjjA_E-AOQgeqlLIxzZxi0zySVybzx6XzqDEyCL1B2L4T"/>
+</div>
+<div class="aspect-square bg-surface-container rounded-lg overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A minimalist overhead view of a laptop screen displaying a clean code editor with colorful syntax highlighting against a dark background. Next to the laptop sits a tablet with a digital sketch of a character. The workspace is pristine and modern, emphasizing the intersection of coding and art." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjm4e9UAfa_T59UsugslF68xhxiLeUpsR-0lYRHLC9xANM--pW2WJnWeGXRLvvD35Bl0147oJaZ6uDOyS8x22o2KKbw57UmsFwdR4V7Q_UZC7-ePwkA_OAtjFXtlyqaCImE1wqPT5XijrAc5QlRLRgrI-pln2Iln3CrOdCphdzjICSXCwRqTNboEYZ-jm9wyZSf_4GQyUTVqHePmnBvjSsnMZcHM2Ti7GERSMpOOEtaEMEY-cM87iv"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Art Gallery (Bento Grid) -->
+<section class="py-section-gap px-margin-desktop max-w-container-max mx-auto" id="gallery">
+<div class="mb-16">
+<h2 class="font-display-lg text-display-lg text-primary">Art Gallery</h2>
+<div class="h-1 w-24 bg-secondary mt-4"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 grid-rows-2 gap-gutter h-[1000px]">
+<!-- Item 1 (Large) -->
+<div class="md:col-span-2 md:row-span-2 group relative overflow-hidden rounded-lg bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A large, detailed digital illustration of a surreal landscape where trees have leaves made of glowing neon circuits. The sky is a deep forest green, and the soil is a rich earthy orange. The lighting is ethereal and mysterious, combining organic and technological elements in a high-contrast artistic style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6xYaPXl2EtVXlk67qaRUajc2iODIXkRi2xsLrHRUX7F8ILFX_bn8smjkFM5Xnhl08-Xb1lATxzEn1F0gyJLlEneFcHuW_YJP_PBthuKuh1GDZfwWFjjqPO_j1dMfK1jRXlzm6Rtxo3LEMkB8ByJLY35kvy4STMviOFNb3N3gxz_cyQlM775S5EJAE85i3JzWNY6My_J-IceFd3-pqRa4nVfRuiq6tHFiRGLqbpf1ySuQKC85Z2o9v"/>
+<div class="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-12 text-white">
+<h3 class="font-headline-lg mb-2">Techno-Nature</h3>
+<p class="font-body-md">Digital Illustration / 2023</p>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="md:col-span-2 group relative overflow-hidden rounded-lg bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="An abstract painting characterized by bold, expressive strokes of dark green, orange, and cream. The composition is asymmetrical and dynamic, evoking a sense of fluid movement. The texture appears tactile, like oil paint on heavy canvas, framed within a minimalist editorial design aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPpVAFPh_1a9Vyxkb_lRt4aEpCMqanpVYQREYlYx9Rv0F2Pt428bfeQyLtLxH9HJL646jLeD5dt2IBHplsbRl-w5KigkpdAIrzvGXoNCYx43ZJYt9yRwj5VBQGEao5IMU-i5x4FoVNpwr-p8y_kK7vF9XM_yTLalgPJf50dUiQY6sdKQ2-1rLF4qu_ZYWsAUeal85CYGrREaoBBLfHC7FPPjOrIXbfCNGXg2jHjcIyOQCasJtuIWXB"/>
+<div class="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-8 text-white">
+<h3 class="font-headline-lg mb-2">Primal Flow</h3>
+<p class="font-body-md">Abstract Traditional / 2024</p>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="group relative overflow-hidden rounded-lg bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A portrait of a futuristic figure wearing intricate, gold-colored ornamental armor. The background is a flat forest green. The style is sharp and graphic, utilizing clean lines and vibrant orange highlights to create a look similar to high-end character design for conceptual art." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_VNFnG4TguHzRj08CB7mZoq4nIlMT_w2n9QnmMXIpoGLUAr-_hnc8JrSdTfWfz_q8F5wNmFdkM67MYvNLdu5AX0c5EoU0kzqi6nVlAlDGO6ZFn9OW9dMX-4dabtte3C7MHg7GoiAP0U6beO0Tu2KIxvUXh7si0ScViu3WeI5-QWzdQYH2sLUeDBgDBOxtvAsTtShRAU1Dx4IyjY67LQtqAIYk21Gg_8G7zeok_uIfHn6P_HSYN61j"/>
+<div class="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-6 text-white">
+<h4 class="font-headline-lg text-2xl mb-1">The Gilded Guard</h4>
+<p class="font-label-sm">Character Design</p>
+</div>
+</div>
+<!-- Item 4 -->
+<div class="group relative overflow-hidden rounded-lg bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A minimalist architectural study in digital art, focusing on the play of light and shadow on sharp concrete angles. The color palette is restricted to muted greys, deep forest green shadows, and a singular, bright orange accent from a window. The mood is serene and architectural." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDC2OIXs5b6LYBaLl8c-nGxvAlGdaN8UaFMzhzu_hwnpFz476cj1u3DAXpwNvLPxvElVoSEmyKbwjhGVzkCTBJKP4S8KqbcNZ0r3ra34twsUhc2xAagj3_psk8ahgtlaJeDaMC4dN1w6bXbgpHM-vKDcbbC2fd6K4XFOMSgqCFOPw_-Q3Ulfb-b0KaR6UNhRk8YubFLQCVwEIu5jFnHvw8pZ10UYPOYD3DsTgJElvltq1CYnkjtbOUy"/>
+<div class="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-6 text-white">
+<h4 class="font-headline-lg text-2xl mb-1">Concrete Echo</h4>
+<p class="font-label-sm">Architecture Series</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Coding Showcase (Pure CSS Slider) -->
+<section class="bg-surface-container-low py-24" id="coding">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-8">
+<div>
+<span class="font-label-sm text-secondary uppercase tracking-[0.3em] mb-4 block">Process &amp; Logic</span>
+<h2 class="font-display-lg text-display-lg text-primary">Coding Showcase</h2>
+</div>
+<p class="max-w-md font-body-md text-on-surface-variant">
+                        My digital sandbox where I turn abstract concepts into interactive realities using HTML, CSS, and modern frameworks.
+                    </p>
+</div>
+<!-- CSS Slider -->
+<div class="relative group">
+<div class="flex overflow-x-auto hide-scrollbar gap-gutter snap-x snap-mandatory pb-12">
+<!-- Project 1 -->
+<div class="min-w-[85%] md:min-w-[45%] snap-center">
+<div class="bg-white rounded-xl overflow-hidden border border-outline-variant hover:border-secondary transition-colors h-full">
+<div class="aspect-video bg-primary overflow-hidden">
+<img class="w-full h-full object-cover opacity-90" data-alt="A sleek website mockup showing a landing page for a fictional creative agency. It features bold typography, a dark forest green header, and vibrant orange call-to-action buttons. The design is modern, with large image sections and a clean, 12-column grid layout." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHk0uU6rSsQ9M2SrE7axsyoQKp_YEpQMcDBUSqWrmTQ8n2c_abZkpMC07gn_CUeOjKUHwYfUzo7n4Z1Uhg5zV5CsJGnqYLJX3VDjew79K4NCPl1mgzQw17XFPJO9kjBhmcK6DZkJS5Ww_z9KNBiv9yK19B025B3NMPiXK4jnQzuOg9JDdoTfrC_ehGzYOJaWE_Uiw4VNgs7pagGFWt0_QyAsEpX88c0h1VH1VlwKMBvhcO7vodUEEO"/>
+</div>
+<div class="p-8">
+<div class="flex gap-2 mb-4">
+<span class="px-3 py-1 bg-surface-container-high rounded text-xs font-bold uppercase tracking-tighter">HTML5</span>
+<span class="px-3 py-1 bg-surface-container-high rounded text-xs font-bold uppercase tracking-tighter">Tailwind CSS</span>
+</div>
+<h3 class="font-headline-lg mb-4">First Landing Page</h3>
+<p class="text-on-surface-variant font-body-md mb-6 italic">"A study in visual hierarchy and responsive structures. Learned the power of utility-first CSS."</p>
+<a class="text-secondary font-bold flex items-center gap-2 group/link" href="#">
+                                        View Project <span class="material-symbols-outlined group-hover/link:translate-x-1 transition-transform">arrow_right_alt</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="min-w-[85%] md:min-w-[45%] snap-center">
+<div class="bg-white rounded-xl overflow-hidden border border-outline-variant hover:border-secondary transition-colors h-full">
+<div class="aspect-video bg-primary overflow-hidden">
+<img class="w-full h-full object-cover opacity-90" data-alt="A UI design showing a complex contact form with custom styled input fields. The theme is earthy and elegant, featuring curved edges and subtle micro-interactions. The background has a soft paper-like texture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzgiUGsx6Q6EpaJgoHNq0kwX4rMGERCtkPMTM7GO8s4Ssc21UnmKF-s8VnqPb0aVFCiwpmaNVJAE1S6fr0lyjzhGyiBoJuV6avkglgYinyMqtJjn1bBPtQ9UigHvEIHgtq_DpAQwD21hiYgP3C9QvkgZ9IHI8rI2D8YepJYjkvgimi3iJ3OSAK7v9dJXPfjYa0BFSAzVTFmf4jpQL3nn0dPRjXkWlrFdCw3ApEYtcwdBymSvPxGkrz"/>
+</div>
+<div class="p-8">
+<div class="flex gap-2 mb-4">
+<span class="px-3 py-1 bg-surface-container-high rounded text-xs font-bold uppercase tracking-tighter">CSS3</span>
+<span class="px-3 py-1 bg-surface-container-high rounded text-xs font-bold uppercase tracking-tighter">Forms</span>
+</div>
+<h3 class="font-headline-lg mb-4">Interactive CSS Forms</h3>
+<p class="text-on-surface-variant font-body-md mb-6 italic">"Focusing on accessibility and user feedback through purely decorative CSS transitions."</p>
+<a class="text-secondary font-bold flex items-center gap-2 group/link" href="#">
+                                        View Project <span class="material-symbols-outlined group-hover/link:translate-x-1 transition-transform">arrow_right_alt</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Project 3 -->
+<div class="min-w-[85%] md:min-w-[45%] snap-center">
+<div class="bg-white rounded-xl overflow-hidden border border-outline-variant hover:border-secondary transition-colors h-full">
+<div class="aspect-video bg-primary overflow-hidden">
+<img class="w-full h-full object-cover opacity-90" data-alt="A dashboard UI designed for an artist portfolio management tool. It features a bento-grid style layout with charts, image upload sections, and a color palette picker. The aesthetic is clean and professional." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDErkXz2RNaOJjkJjn5rfkPUAXtfzr7IIWKSnosu5b7WvywW6oFmglAiqQ4sb4C__70AN33MluxISAwJzmohiWyrQ3h08lKgfYs09_QYEr40W5Ze4bHYENYGluweq0KdzsQSXU7uPa75RSO1TTX1cdA-184dBEn01Ev_TVLq4_dGZQL2ttIycSU70PHf8ShBcA81KU3pq88cfE1bKGV8rUu_eSWWdFXcbo_t8DSk3QyAeKLNOJaDwUR"/>
+</div>
+<div class="p-8">
+<div class="flex gap-2 mb-4">
+<span class="px-3 py-1 bg-surface-container-high rounded text-xs font-bold uppercase tracking-tighter">JavaScript</span>
+<span class="px-3 py-1 bg-surface-container-high rounded text-xs font-bold uppercase tracking-tighter">Bento Grid</span>
+</div>
+<h3 class="font-headline-lg mb-4">Artist Dashboard</h3>
+<p class="text-on-surface-variant font-body-md mb-6 italic">"Exploring asymmetrical layouts and dynamic content loading using modern layout techniques."</p>
+<a class="text-secondary font-bold flex items-center gap-2 group/link" href="#">
+                                        View Project <span class="material-symbols-outlined group-hover/link:translate-x-1 transition-transform">arrow_right_alt</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-section-gap px-margin-desktop bg-surface relative overflow-hidden" id="contact">
+<!-- Background Decorative Text -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none select-none opacity-5">
+<span class="text-[300px] font-black text-primary leading-none">HELLO</span>
+</div>
+<div class="max-w-container-max mx-auto relative z-10 text-center">
+<h2 class="font-display-xl text-display-xl text-primary mb-12">Let's craft <span class="text-secondary">together.</span></h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+<a class="group p-10 bg-white border border-outline-variant hover:bg-primary transition-all duration-300 rounded-xl" href="#">
+<span class="material-symbols-outlined text-4xl text-secondary mb-6 group-hover:scale-110 transition-transform block">alternate_email</span>
+<h4 class="font-headline-lg text-2xl group-hover:text-white transition-colors">Email</h4>
+<p class="text-on-surface-variant group-hover:text-surface-variant transition-colors">hello@helena.design</p>
+</a>
+<a class="group p-10 bg-white border border-outline-variant hover:bg-primary transition-all duration-300 rounded-xl" href="#">
+<span class="material-symbols-outlined text-4xl text-secondary mb-6 group-hover:scale-110 transition-transform block">photo_camera</span>
+<h4 class="font-headline-lg text-2xl group-hover:text-white transition-colors">Instagram</h4>
+<p class="text-on-surface-variant group-hover:text-surface-variant transition-colors">@helena_visuals</p>
+</a>
+<a class="group p-10 bg-white border border-outline-variant hover:bg-primary transition-all duration-300 rounded-xl" href="#">
+<span class="material-symbols-outlined text-4xl text-secondary mb-6 group-hover:scale-110 transition-transform block">work</span>
+<h4 class="font-headline-lg text-2xl group-hover:text-white transition-colors">LinkedIn</h4>
+<p class="text-on-surface-variant group-hover:text-surface-variant transition-colors">Helena Smieszek</p>
+</a>
+</div>
+<form class="max-w-2xl mx-auto text-left space-y-6 bg-surface-container p-12 rounded-2xl">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="font-label-lg uppercase tracking-wider text-outline">Name</label>
+<input class="w-full bg-white border-none rounded-lg p-4 focus:ring-2 focus:ring-secondary outline-none transition-all" placeholder="Your Name" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-lg uppercase tracking-wider text-outline">Email</label>
+<input class="w-full bg-white border-none rounded-lg p-4 focus:ring-2 focus:ring-secondary outline-none transition-all" placeholder="Your Email" type="email"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-lg uppercase tracking-wider text-outline">Message</label>
+<textarea class="w-full bg-white border-none rounded-lg p-4 focus:ring-2 focus:ring-secondary outline-none transition-all" placeholder="Tell me about your project..." rows="4"></textarea>
+</div>
+<button class="w-full py-4 bg-secondary-container text-primary font-bold rounded-lg hover:bg-secondary hover:text-white transition-all text-lg">Send Message</button>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary text-surface py-16 px-margin-desktop">
+<div class="max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex flex-col gap-2">
+<span class="font-headline-lg text-headline-lg font-bold text-surface">Helena Smieszek</span>
+<p class="font-body-md opacity-60">© 2024 Helena Smieszek. Art &amp; Code.</p>
+</div>
+<div class="flex gap-8">
+<a class="font-label-lg text-surface-variant hover:text-secondary-container transition-all duration-200 hover:translate-x-1" href="#">Email</a>
+<a class="font-label-lg text-surface-variant hover:text-secondary-container transition-all duration-200 hover:translate-x-1" href="#">LinkedIn</a>
+<a class="font-label-lg text-surface-variant hover:text-secondary-container transition-all duration-200 hover:translate-x-1" href="#">Instagram</a>
+<a class="font-label-lg text-surface-variant hover:text-secondary-container transition-all duration-200 hover:translate-x-1" href="#">GitHub</a>
+</div>
+</div>
+</footer>
+<!-- Custom Cursor Effect -->
+<div class="fixed w-8 h-8 rounded-full border-2 border-secondary-container pointer-events-none z-[100] mix-blend-difference transition-transform duration-100 ease-out hidden md:block" id="cursor"></div>
+<script>
+        const cursor = document.getElementById('cursor');
+        document.addEventListener('mousemove', (e) => {
+            cursor.style.left = e.clientX - 16 + 'px';
+            cursor.style.top = e.clientY - 16 + 'px';
+        });
+
+        document.querySelectorAll('a, button').forEach(el => {
+            el.addEventListener('mouseenter', () => cursor.classList.add('scale-[2.5]', 'bg-secondary-container/20'));
+            el.addEventListener('mouseleave', () => cursor.classList.remove('scale-[2.5]', 'bg-secondary-container/20'));
+        });
+
+        // Intersection Observer for fade-in effects
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section > div').forEach(el => {
+            el.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+            observer.observe(el);
+        });
+    </script>
+</body></html>
